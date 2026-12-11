@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<martif type="TBX" xml:lang="en">
+  <martifHeader>
+    <fileDesc>
+      <sourceDesc>
+        <p>Учебный глоссарий ГИА</p>
+      </sourceDesc>
+    </fileDesc>
+  </martifHeader>
+  <text>
+    <body>
+      <termEntry id="t01">
+        <langSet xml:lang="en">
+          <tig>
+            <term>course</term>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ru">
+          <tig>
+            <term>курс</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry id="t02">
+        <langSet xml:lang="en">
+          <tig>
+            <term>online course</term>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ru">
+          <tig>
+            <term>онлайн-курс</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry id="t03">
+        <langSet xml:lang="en">
+          <tig>
+            <term>system</term>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ru">
+          <tig>
+            <term>система</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry id="t04">
+        <langSet xml:lang="en">
+          <tig>
+            <term>learning management system</term>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ru">
+          <tig>
+            <term>система управления обучением</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry id="t05">
+        <langSet xml:lang="en">
+          <tig>
+            <term>assessment</term>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ru">
+          <tig>
+            <term>оценивание</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry id="t06">
+        <langSet xml:lang="en">
+          <tig>
+            <term>formative assessment</term>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ru">
+          <tig>
+            <term>формирующее оценивание</term>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry id="t07">
+        <langSet xml:lang="en">
+          <tig>
+            <term>course materials</term>
+          </tig>
+        </langSet>
+        <langSet xml:lang="ru">
+          <tig>
+            <term>материалы курса</term>
+          </tig>
+        </langSet>
+      </termEntry>
+    </body>
+  </text>
+</martif>

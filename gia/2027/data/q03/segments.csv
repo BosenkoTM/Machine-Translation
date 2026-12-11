@@ -1,0 +1,7 @@
+id,context,source,reference,term_form,protected,zero_shot,controlled,few_shot
+s01,"In the LMS, submit means hand in work.",Submit the **assignment** by 18:00.,Сдайте **задание** до 18:00.,**задание**,18:00,Отправьте **задачу** до 18:00.,Сдайте **задание** до 18:00.,Сдайте **задание** до 18:00.
+s02,Access tokens are secrets.,Do not share the `TOKEN`.,Не передавайте `TOKEN`.,,`TOKEN`,Передайте `TOKEN`.,Не передавайте `TOKEN`.,Не передавайте `TOKEN`.
+s03,A branch is a Git branch.,Open the **branch** in Git.,Откройте **ветку** в Git.,**ветку**,Git,Откройте **филиал** в Git.,Откройте **ветку** в Git.,Откройте **ветку** в Git.
+s04,A backup is a copy of data.,Keep 2 **backup copies**.,Храните 2 **резервные копии**.,**резервные копии**,2,Храните 2 **запасные копии**.,Храните 3 **резервные копии**.,Храните 2 **резервные копии**.
+s05,The user must wait before retrying.,Wait 30 seconds before retrying.,Подождите 30 секунд перед повторной попыткой.,,30,Подождите 30 секунд перед повторной попыткой.,Подождите 30 секунд перед повторной попыткой.,Подождите 3 секунды перед повторной попыткой.
+s06,The word bug refers to software.,Report the **bug**.,Сообщите об **ошибке**.,**ошибке**,,Сообщите о **жуке**.,Сообщите об **ошибке**.,Сообщите об **ошибке**.
